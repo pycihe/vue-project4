@@ -1,9 +1,14 @@
 {
   "home": "Home",
   "about": "About",
+  "title": "Bachelor of Arts (Honours) in Translation Technology",
   "intro": "Introduction",
+  "intro_text": "This is the home page of the {{prog}} programme.",
+  "promotion": "Please use promotion code {{code}}.",
   "structure": "Programme overview",
-  "aim": "Programme aim",
-  "title": "Programme Title",
-  "years": "Number of Years"
+  "aim_one": "The programme has only {{count}} aim:",
+  "aim_other": "The programme has {{count}} aims:",
+  "aim1": "to develop critical thinking skills.",
+  "aim2": "to foster research abilities and $t(aim1)",
+  "aim3": "to enhance practical knowledge and $t(aim2)"
 }

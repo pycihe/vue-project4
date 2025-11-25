@@ -1,11 +1,11 @@
 <script setup></script>
 
 <template>
-  <h1>{{$t('aim')}}</h1>
+  <h1>{{$t('aim',{count:3})}}</h1>
   <ol>
-    <li> </li>
-    <li> </li>
-    <li> </li> 
+    <li>{{$t('aim1')}} </li>
+    <li>{{$t('aim2')}}</li>
+    <li>{{$t('aim3')}} </li> 
   </ol>
 
 </template>

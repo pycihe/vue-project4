@@ -1,9 +1,13 @@
 {
   "home": "首页",
   "about": "课程信息",
+  "title": "翻译科技（荣誉）文学士",
   "intro": "介紹",
-  "structure": "课程概述",
-  "aim": "课程目标",
-  "title": "课程名称",
-  "years": "年数"
+  "intro_text": "这是{{prog}}的首页.",
+  "promotion": "请使用优惠码 {{code}}.",
+  "aim_one": "这个课程只有一个目标:",
+  "aim_other": "这个课程有{{count}}个目标:",
+  "aim1": "培养批判性思维能力",
+  "aim2": "培养研究能力和$t(aim1)",
+  "aim3": "增强实践知识和$t(aim2)"
 }

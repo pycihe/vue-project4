@@ -1,9 +1,13 @@
 {
   "home": "首頁",
   "about": "關於",
+  "title": "翻譯科技（榮譽）文學士",
   "intro": "介紹",
-  "structure": "課程概述",
-  "aim": "課程目標",
-  "title": "課程名稱",
-  "years": "年數"
+  "intro_text": "這是{{prog}}課程的首頁.",
+  "promotion": "請使用優惠碼 {{code}}.",
+  "aim_one": "這個課程只有一個目標:",
+  "aim_other": "這個課程有{{count}}個目標:",
+  "aim1": "培養批判性思考能力",
+  "aim2": "培養研究能力和$t(aim1)",
+  "aim3": "增強實踐知識和$t(aim2)"
 }

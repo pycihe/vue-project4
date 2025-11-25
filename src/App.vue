@@ -5,7 +5,9 @@
     <button v-on:click="$i18next.changeLanguage('en')">
       English</button>    
     <button v-on:click="$i18next.changeLanguage('zh')">
-      中文</button>  
+      繁體中文</button>  
+    <button v-on:click="$i18next.changeLanguage('zh-CN')">
+      简体中文</button>
   </div>  
   <nav>
     <router-link to="/">
